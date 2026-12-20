@@ -36,8 +36,8 @@
             },
             {
                 "name": "hxcpp",
-                "link": "https://github.com/FunkinCrew/hxcpp",
-                "branch": "funkin"
+                "link": "https://github.com/Psych-Slice/hxcpp",
+                "branch": "1a468335a0016aa87439c1878b5b845f88a4bae0"
             },
             {
                 "name": "hxvlc",
